@@ -1,0 +1,7 @@
+.env
+secrets/
+data/*.db
+attachments/*
+!attachments/.gitkeep
+__pycache__/
+.pytest_cache/
